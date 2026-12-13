@@ -4,6 +4,10 @@
 [![build status](https://github.com/StalkR/imdb/actions/workflows/build.yml/badge.svg)](https://github.com/StalkR/imdb/actions/workflows/build.yml)
 [![test status](https://github.com/StalkR/imdb/actions/workflows/test.yml/badge.svg)](https://github.com/StalkR/imdb/actions/workflows/test.yml)
 
+> [!NOTE]
+> IMDb enabled Amazon WAF so scraping fails, rendering this project useless.
+> Use [TMDB](https://www.themoviedb.org/) instead.
+
 Unofficial IMDb API in Go.
 
 ## Usage
